@@ -1,0 +1,2 @@
+loss,smooth loss,IntelliValSet_code,h,ffnh,numh,numl,lr,bs,ti,exact_N,N_add_emb,D,D/N,round(D/N),ND,N,M,C
+,,0.989,3328,9136,47,52,0.0004779,640,97187,6369572352,6805779968,1.27E+11,19.99897915,0,8.11E+20,6369572352,42061702535,5.36E+21

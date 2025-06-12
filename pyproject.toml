@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scalinglaw_utils"
+version = "0.0.0"
+description = "Scaling Law Research Toolbox"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+]
+# torch, vllm installation must be handled outside of this file
+dependencies = [
+        "jupyter","ipdb", "pandas","numpy","matplotlib", "scikit-learn", "tabulate",
+        "plotly","sympy",
+        "typer","orjson","seaborn",
+        "pymongo", "shortuuid",
+        "transformers"
+]
+
+[tool.setuptools.packages.find]
+exclude = ["log","test","examples","external"]
+
+[tool.wheel]
+exclude = ["log","test","examples","external"]
